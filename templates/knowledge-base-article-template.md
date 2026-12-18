@@ -6,7 +6,6 @@
 |---|---|
 | Article ID | KB-000 |
 | Category | |
-| Support Level | Tier 1 |
 | Applicable Systems | |
 | Last Updated | YYYY-MM-DD |
 
@@ -40,11 +39,15 @@
 
 [Instructions]
 
-## Resolution Verification
+### Step 4 - [Verify Functionality]
 
 - [Method to confirm the issue is resolved.]
 - [Method to confirm normal functionality.]
 - [Confirm resolution with the end user.]
+
+### Step 5 - [Document the Resolution]
+
+[Documentation]
 
 ## Escalation Criteria
 
@@ -60,7 +63,3 @@ When escalating, document:
 - Troubleshooting steps performed
 - Relevant error messages
 - Results of troubleshooting
-
-## References
-
-- [Supporting documentation]
