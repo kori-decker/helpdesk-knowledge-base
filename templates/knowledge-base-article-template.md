@@ -27,15 +27,15 @@
 
 ## Troubleshooting
 
-### Step 1 — [Identify the problem]
+### Step 1 - [Identify the problem]
 
 [Instructions]
 
-### Step 2 — [Perform initial troubleshooting]
+### Step 2 - [Determine the Cause]
 
 [Instructions]
 
-### Step 3 — [Perform additional troubleshooting]
+### Step 3 - [Resolve the Issue]
 
 [Instructions]
 
@@ -47,7 +47,13 @@
 
 ### Step 5 - [Document the Resolution]
 
-[Documentation]
+**Document the following information in the support ticket:**
+- Reported issue and symptoms.
+- Diagnostic tests performed and their results.
+- Identified cause of the issue, if confirmed.
+- Troubleshooting steps taken.
+- Results of functionality verification.
+- End-user confirmation that the issue has been resolved.
 
 ## Escalation Criteria
 
