@@ -1,6 +1,6 @@
 # Operating Systems
 
-Knowledge base articles covering operating system issues, configuration, maintenance, and troubleshooting.
+Knowledge base articles covering operating system configuration, system performance, updates, and operating system-related issues.
 
 ## Articles
 | Article ID | Article Title | Applicable Systems |
