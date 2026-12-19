@@ -1,6 +1,6 @@
-# Networking & Connectivity
+# Networking
 
-Knowledge base articles covering network connectivity, IP addressing, DNS, DHCP, and wireless troubleshooting.
+Knowledge base articles covering network connectivity, network configuration, network services, and network-related issues.
 
 ## Articles
 | Article ID | Article Title | Applicable Systems |
