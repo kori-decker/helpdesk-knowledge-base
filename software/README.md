@@ -1,6 +1,6 @@
-# Software & Applications
+# Software
 
-Knowledge base articles covering application installation, configuration, updates, and troubleshooting.
+Knowledge base articles covering software installation, application configuration, software compatibility, and application-related issues.
 
 ## Articles
 
