@@ -1,6 +1,6 @@
-# Active Directory & Account Management
+# Active Directory
 
-Knowledge base articles covering user accounts, password resets, account lockouts, permissions, and domain-related issues.
+Knowledge base articles covering Active Directory account management, authentication, permissions, and access-related issues.
 
 ## Articles
 | Article ID | Article Title | Applicable Systems |
