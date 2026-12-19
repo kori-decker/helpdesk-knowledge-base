@@ -1,6 +1,6 @@
-# Hardware & Peripherals
+# Hardware
 
-Knowledge base articles covering computer hardware, storage devices, displays, and peripheral troubleshooting.
+Knowledge base articles covering hardware components, peripheral devices, hardware connectivity, and hardware-related issues.
 
 ## Articles
 | Article ID | Article Title | Applicable Systems |
