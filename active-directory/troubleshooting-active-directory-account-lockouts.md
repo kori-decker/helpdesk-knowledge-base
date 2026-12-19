@@ -39,7 +39,6 @@ A locked account may prevent an end user from logging into their workstation or 
 ### Step 1 - Identify the Problem
 
 **Gather information from the end user:**
-
 - When did you first encounter this issue?
 - What error message are you receiving?
 - Has your account been locked out recently, or is this the first time?
