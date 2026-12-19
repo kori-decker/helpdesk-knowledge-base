@@ -2,53 +2,38 @@
 
 ## Overview
 
-This project is a simulated internal IT help desk knowledge base designed to document common technical issues, troubleshooting procedures, and solutions for end-user support.
+This project is a simulated internal IT help desk knowledge base documenting common technical issues, troubleshooting procedures, and solutions for end-user support.
 
-I created this project to apply my knowledge of information technology, develop my technical documentation skills, and demonstrate a structured approach to troubleshooting.
-
-## Objectives
-
-- Develop practical IT troubleshooting skills.
-- Create clear, consistent technical documentation.
-- Apply industry-standard troubleshooting methodologies.
-- Translate technical concepts into actionable instructions.
-- Build a centralized reference for common IT support scenarios.
+I created this project to apply my IT knowledge, develop my technical documentation skills, and demonstrate a structured approach to troubleshooting.
 
 ## Knowledge Base Categories
 
-- Windows & Operating Systems
-- Networking & Connectivity
-- Active Directory & Account Management
-- Hardware & Peripherals
-- Printers
-- Security
-- Software & Applications
+- [Active Directory](active-directory/)
+- [Hardware](hardware/)
+- [Networking](networking/)
+- [Operating Systems](operating-systems/)
+- [Printers](printers/)
+- [Security](security/)
+- [Software](software/)
 
 ## Article Structure
 
-Each knowledge base article will follow a standardized format covering:
+Each knowledge base article follows a standardized format:
 
-- Issue description
-- Common symptoms
+- Article information
+- Overview
+- Symptoms
 - Possible causes
-- Troubleshooting procedures
-- Resolution verification
+- Troubleshooting
+  - Identify the problem
+  - Determine the cause
+  - Resolve the issue
+  - Verify functionality
+  - Document the resolution
 - Escalation criteria
 
-## Skills Demonstrated
-
-- Technical documentation
-- IT troubleshooting
-- End-user support
-- Problem-solving
-- Technical communication
-- Knowledge management
-- Git and GitHub
+The [Templates](templates/) folder contains the standard template used to create each article.
 
 ## Project Status
 
-This project is currently in development and will be expanded as I continue developing my technical knowledge and practical IT support skills.
-
-## About Me
-
-I have an Associate of Applied Science degree in Information Security and am currently working on obtaining my CompTIA A+ certification.
+This is an ongoing project that will continue to expand as I develop my technical knowledge and IT support skills.
