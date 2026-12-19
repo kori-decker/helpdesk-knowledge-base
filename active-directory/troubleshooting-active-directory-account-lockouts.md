@@ -5,7 +5,7 @@
 | Field | Details |
 |---|---|
 | Article ID | KB-004 |
-| Category | Account & Access Management |
+| Category | Active Directory |
 | Applicable Systems | Windows, Active Directory Domain Services (AD DS) |
 | Last Updated | 2026-12-19 |
 
